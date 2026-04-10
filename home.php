@@ -547,8 +547,6 @@ a{ text-decoration:none; color:white; }
       <div class="blog-item">
         <div class="blog-img">
           <img src="images/blog-1-1043x650.jpg">
-           <!-- <img src="images/<?= htmlspecialchars($b['image']) ?>"> -->
-          <!-- <img src="images/<?= $b['image'] ?>"> <img src="images/<?= $blog['image'] ?>" class="blog-img" alt=""> -->
           <div class="hover-icons"><i class="bi bi-search"></i><i class="bi bi-link-45deg"></i></div>
         </div>
         <div class="blog-content">
